@@ -25,7 +25,7 @@ Every character in the RCSU is played by a real RC vehicle. Each one is torn dow
 | Character | RC model | Type |
 |---|---|---|
 | [Base Director](characters/base-director.md) | RGT EX86120 Desert Fox (blue) | Crawler |
-| [Brady](characters/brady.md) | Ford Bronco (light blue, R1602) | Off-road truck |
+| [Brady](characters/brady.md) | HB Toys APEX4 HB-R1602 6th Gen Ford Bronco 1/16 (light blue) | Crawler |
 | [Grom](characters/grom.md) | Arrma Gorgon Grom 1/16 (yellow) | Monster truck |
 | [Halden Cross](characters/halden-cross.md) | RC4WD Gelände II FJ40 (red) | Crawler |
 | [HOTEL-1](characters/hotel-1.md) | FMS Hummer (yellow) | Off-road truck |

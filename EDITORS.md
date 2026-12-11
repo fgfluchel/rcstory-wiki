@@ -18,3 +18,7 @@ Open items found while seeding the wiki (Oct 2026). Resolve, then update the pag
 11. **Open questions** — Is Leopard Actual RMT-Aegis's or the Coalition's? Is Brady one Bronco across both roles?
 12. **No page yet** — RMT-Aegis, Iron Scorpions, Empress Transport Brigade, Valkyrie Detachment, Crushers 3rd Rift Recon Team and Eastern European Coalition need unit pages.
 13. **Resolved** — K2 is the Segway robotic lawnmower. Oliphaunt is the Volvo articulated dump truck (also the "Volvo Arty Dumptruck" cargo).
+
+## Brady, Dec 2026
+
+14. **Brady** — canon from Koda's Dec 11 email (Cortana's July/August archive, confirmed by Frederick) added to the page. Held back until Frederick confirms them (not in the archive): a light-bar/siren malfunction, and a later move from tactical duty to Base Security. The neighbors' first names behind the name origin are left off the public page. Photos are pending from Drive staging.
