@@ -114,6 +114,17 @@ nav:
       - RRGC: units/rrgc.md
       - Assimilators: units/assimilators.md
       - Quantum Heretics: units/quantum-heretics.md
+      - The Mechanized: units/the-mechanized.md
+      - RMT-Aegis: units/rmt-aegis.md
+      - Iron Scorpions: units/iron-scorpions.md
+      - Iron Wolves (3rd ETB): units/iron-wolves.md
+      - Empress Transport Brigade: units/empress-transport-brigade.md
+      - Crushers 3rd Rift Recon Team: units/crushers-3rd-rift-recon-team.md
+      - Rocky Recon Interspatial Squad: units/rocky-recon-interspatial-squad.md
+      - Aurora 16: units/aurora-16.md
+      - Space Command: units/space-command.md
+      - Eastern European Coalition: units/eastern-european-coalition.md
+      - The Veilwardens: units/the-veilwardens.md
   - Locations:
       - locations/index.md
       - Mount Titan: locations/mount-titan.md
@@ -124,10 +135,18 @@ nav:
       - Slice 10904: locations/slice-10904.md
       - Wendaska: locations/wendaska.md
       - DNA Farm: locations/dna-farm.md
+      - The Mini-Quarry: locations/the-mini-quarry.md
   - Phenomena:
       - phenomena/index.md
       - Project H: phenomena/project-h.md
       - Rift Zones: phenomena/rift-zones.md
+      - Dragonstone: phenomena/dragonstone.md
+      - The Fracture: phenomena/the-fracture.md
+      - The Gifted: phenomena/the-gifted.md
+      - Rift Qualified: phenomena/rift-qualified.md
+      - Genesis Numbers: phenomena/genesis-numbers.md
+      - Hydraulic Evolution: phenomena/hydraulic-evolution.md
+      - The Mulch-Bed Evaluation: phenomena/mulch-bed-evaluation.md
   - Music:
       - music/index.md
   - Shop the Rigs: shop.md

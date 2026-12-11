@@ -9,3 +9,14 @@
 | [RRGC](rrgc.md) | Joint | Vantor & Solance's faction |
 | [Assimilators](assimilators.md) | Antagonist | Hostile faction |
 | [Quantum Heretics](quantum-heretics.md) | Antagonist | Hostile faction |
+| [RMT-Aegis](rmt-aegis.md) | Military | Armored recon element nested inside the 17th IEG |
+| [Iron Scorpions](iron-scorpions.md) | Military | The crew of the Shadowrift Barricade Incident |
+| [3rd Expeditionary Transport Battalion "Iron Wolves"](iron-wolves.md) | Military | Armored convoy logistics |
+| [Empress Transport Brigade](empress-transport-brigade.md) | Civilian | Civilian heavy-haul logistics |
+| [Crushers 3rd Rift Recon Team](crushers-3rd-rift-recon-team.md) | Civilian | Hulk, Ole Red and Yellow Crusher |
+| [Rocky Recon Interspatial Squad](rocky-recon-interspatial-squad.md) | Military | Light FJ recon unit |
+| [Aurora 16](aurora-16.md) | Joint | Four-vehicle special operations squad |
+| [Space Command](space-command.md) | Joint | Top-level multinational umbrella |
+| [Eastern European Coalition](eastern-european-coalition.md) | Joint | Armored division formed after the Wendaska Accords |
+| [The Veilwardens](the-veilwardens.md) | Secret society | Oldest guardians of the Shadowrift |
+| [The Mechanized](the-mechanized.md) | Antagonist | AI swarm hunting Dragonstone |

@@ -10,3 +10,4 @@
 | [Slice 10904](slice-10904.md) | |
 | [Wendaska](wendaska.md) | |
 | [DNA Farm](dna-farm.md) | |
+| [The Mini-Quarry](the-mini-quarry.md) | The DNA Farm's Dragonstone extraction operation |
