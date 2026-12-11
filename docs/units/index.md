@@ -20,3 +20,5 @@
 | [Eastern European Coalition](eastern-european-coalition.md) | Joint | Armored division formed after the Wendaska Accords |
 | [The Veilwardens](the-veilwardens.md) | Secret society | Oldest guardians of the Shadowrift |
 | [The Mechanized](the-mechanized.md) | Antagonist | AI swarm hunting Dragonstone |
+| [Castle Police](castle-police.md) | Installation police | Lawful bridge between the civilian world and the SPA world |
+| [I.O.C. Council](ioc-council.md) | Civilian | Oversight body made up of exotic vehicles |

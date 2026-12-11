@@ -30,7 +30,7 @@ tags:
 | Aegis-1B | [Violent](../characters/violent.md) |
 | Aegis-3 | [Stone](../characters/stone.md) |
 | Aegis-3B | [Specter](../characters/specter.md) |
-| Aegis-4 | [Brady](../characters/brady.md) |
+| Aegis-4 | [Brady](../characters/brady.md) (reassigned to [Castle Police](castle-police.md)) |
 | Aegis-4B | [Sherman Actual](../characters/sherman-actual.md) |
 | Aegis-5 | [Leopard Actual](../characters/leopard-actual.md) |
 

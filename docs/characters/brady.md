@@ -2,7 +2,7 @@
 tags:
   - Character
   - Civilian
-  - RMT-Aegis
+  - Castle Police
   - Slice 10904
 ---
 
@@ -16,15 +16,19 @@ tags:
 |---|---|
 | Radio designation | R1602, "Romeo 1602" |
 | Affiliation | Civilian, Founding Organization |
-| Roles | Aegis-4 Support/Liaison · Slice 10904 civilian security |
+| Roles | [Castle Police](../units/castle-police.md) · formerly Aegis-4 Support/Liaison |
 | Reports to | [Base Director](base-director.md) (civilian matters) · [Halden Cross](halden-cross.md) (logistics) |
 | Rig | HB Toys APEX4 HB-R1602 6th Gen Ford Bronco, 1/16, aqua blue |
 
 </div>
 
-**Brady** (R1602, radio designation "Romeo 1602") drives an aqua-blue Ford Bronco and wears two hats. He is RMT-Aegis's support and liaison element (Aegis-4), and he is also Civilian Security for [Slice 10904](../locations/slice-10904.md). As a civilian representative of the Founding Organization, he runs perimeter patrol and low-security oversight around the home slice.
+**Brady** (R1602, radio designation "Romeo 1602") drives an aqua-blue Ford Bronco. He started out as [RMT-Aegis](../units/rmt-aegis.md)'s support and liaison element (Aegis-4), and as a civilian representative of the Founding Organization he runs perimeter patrol and low-security oversight around the home slice, [Slice 10904](../locations/slice-10904.md). He now serves with [Castle Police](../units/castle-police.md).
 
 His low-key, friendly, neighborhood-watch energy is a deliberate contrast to the mythic convoy titans like [Mûmak](mumak.md) and [Oliphaunt](oliphaunt.md).
+
+## Why he left tactical duty
+
+Brady's light bar has a quirk: **it can't be turned off, no matter what.** It isn't a malfunction. It's simply how the rig is built, and it's an annoying one for anyone who needs to run dark. That is the opposite of tactical, so he was moved off the Aegis roster to [Castle Police](../units/castle-police.md), where being seen from a long way off is the whole point.
 
 ## Personality
 
