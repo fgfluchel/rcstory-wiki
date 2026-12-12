@@ -22,3 +22,7 @@ Open items found while seeding the wiki (Oct 2026). Resolve, then update the pag
 ## Brady, Dec 2026
 
 14. **Brady** — resolved Dec 11: the light-bar "malfunction" is a rig quirk (the lights can't be turned off), not a fault. Because that isn't tactical, Frederick moved Brady off the Aegis roster to Castle Police. Added to the page. The neighbors' first names behind the name origin stay off the public page. Photos are pending from Drive staging.
+
+## Hummers, Dec 2026
+
+15. **Ronin Dex / Violent** — resolved Dec 12 (Frederick, via Koda): the tan TP.123 Hummer is Ronin Dex (TR-123, Aegis-1B); "Violent" is the Hummer Team's unit nickname, now a unit page. Dark grey Hummer = Specter (Aegis-3B). TP.123 / ZJ.E0012 print is factory livery on both. Z.E.R.O-2 tail number carried over from the old Violent entry. Photos pending from Drive staging.

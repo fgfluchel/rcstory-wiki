@@ -27,7 +27,7 @@ The cast of the RC Story Cinematic Universe, listed alphabetically. Characters w
 | [Oliphaunt](oliphaunt.md) | Civilian · Project H | Volvo A40G articulated dump truck | Rookie heavy |
 | [Pug](pug.md) | Civilian · Empress Transport Brigade | Scania 730 V8 + lowboy | Unit 1501G1 |
 | [Ripsaw](ripsaw.md) | — | Tracked tank | Wolfslayer's cargo |
-| [Ronin Dex](ronin-dex.md) | Military · Project H | — | TR-123 |
+| [Ronin Dex](ronin-dex.md) | Military · RMT-Aegis | Tan Hummer | TR-123; Aegis-1B; Hummer Team "Violent" |
 | [Rowan Hale Abrams](rowan-hale-abrams.md) | Military · RMT-Aegis | Rides in HOTEL-1 | Lt. Col.; "Aegis Actual" |
 | [Scania](scania.md) | Civilian · Project H | Scania flatbed carrier | Rookie transport |
 | [Sherman Actual](sherman-actual.md) | Military · RMT-Aegis | M4A3 Sherman | Aegis-4B |
@@ -38,7 +38,6 @@ The cast of the RC Story Cinematic Universe, listed alphabetically. Characters w
 | [Stone](stone.md) | Military · RMT-Aegis | Willys MB + trailer | Aegis-3 scout |
 | [Valkyrie](valkyrie.md) | Military · Valkyrie Detachment | C184 MD500 micro heli | Squad leader |
 | [Vantor & Solance](vantor-and-solance.md) | Joint · RRGC | Blue and yellow Desert Fox | Twin Spear Doctrine |
-| [Violent](violent.md) | Military · RMT-Aegis | Tan Hummer | Aegis-1B |
 | [Winfield Actual](winfield-actual.md) | Military · RMT-Aegis | M1 Abrams MBT | Aegis-1 |
 | [Wolfslayer](wolfslayer.md) | Unknown | Grey Scania 770S heavy hauler | The one true Wolfslayer |
 | [Yellow Crusher](yellow-crusher.md) | Civilian · Crushers 3rd Rift Recon | Crusher-platform rock racer (yellow) | Hazard-zone scout |

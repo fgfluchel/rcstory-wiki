@@ -27,9 +27,11 @@ tags:
 |---|---|
 | Aegis-Actual | [HOTEL-1](../characters/hotel-1.md) |
 | Aegis-1 | [Winfield Actual](../characters/winfield-actual.md) |
-| Aegis-1B | [Violent](../characters/violent.md) |
+| Aegis-1B | [Ronin Dex](../characters/ronin-dex.md) |
 | Aegis-3 | [Stone](../characters/stone.md) |
 | Aegis-3B | [Specter](../characters/specter.md) |
+
+Ronin Dex and Specter together are the Hummer Team, nicknamed [Violent](violent.md).
 | Aegis-4 | [Brady](../characters/brady.md) (reassigned to [Castle Police](castle-police.md)) |
 | Aegis-4B | [Sherman Actual](../characters/sherman-actual.md) |
 | Aegis-5 | [Leopard Actual](../characters/leopard-actual.md) |

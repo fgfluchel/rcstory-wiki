@@ -40,7 +40,7 @@ Every character in the RCSU is played by a real RC vehicle. Each one is torn dow
 | [Yellow Crusher](characters/yellow-crusher.md) | Crusher platform (yellow) | Rock racer |
 | [Vantor](characters/vantor-and-solance.md) | RGT EX86120 Desert Fox (blue) | Crawler |
 | [Solance](characters/vantor-and-solance.md) | RGT EX86120 Desert Fox (yellow) | Crawler |
-| [Violent](characters/violent.md) | Hummer (tan) | Off-road truck |
+| [Ronin Dex](characters/ronin-dex.md) | Hummer (tan) | Off-road truck |
 
 ## Armor, aircraft, track & robots
 

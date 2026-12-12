@@ -44,7 +44,7 @@ Space Command → CIOD → [17th IEG](../units/17th-ieg.md) → RMT-Aegis → Ae
 |---|---|---|
 | Command | [HOTEL-1](hotel-1.md) | Yellow FMS Hummer |
 | Aegis-1 | [Winfield Actual](winfield-actual.md) | M1 Abrams MBT |
-| Aegis-1B | [Violent](violent.md) | Tan Hummer |
+| Aegis-1B | [Ronin Dex](ronin-dex.md) | Tan Hummer |
 | Aegis-3 | [Stone](stone.md) | Willys MB + trailer |
 | Aegis-3B | [Specter](specter.md) | Dark grey Hummer |
 | Aegis-4 | [Brady](brady.md) | Light blue Ford Bronco |

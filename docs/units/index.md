@@ -10,6 +10,7 @@
 | [Assimilators](assimilators.md) | Antagonist | Hostile faction |
 | [Quantum Heretics](quantum-heretics.md) | Antagonist | Hostile faction |
 | [RMT-Aegis](rmt-aegis.md) | Military | Armored recon element nested inside the 17th IEG |
+| [Violent](violent.md) | Military | Nickname of RMT-Aegis's Hummer Team (Ronin Dex + Specter) |
 | [Iron Scorpions](iron-scorpions.md) | Military | The crew of the Shadowrift Barricade Incident |
 | [3rd Expeditionary Transport Battalion "Iron Wolves"](iron-wolves.md) | Military | Armored convoy logistics |
 | [Empress Transport Brigade](empress-transport-brigade.md) | Civilian | Civilian heavy-haul logistics |
