@@ -26,3 +26,7 @@ Open items found while seeding the wiki (Oct 2026). Resolve, then update the pag
 ## Hummers, Dec 2026
 
 15. **Ronin Dex / Violent** — resolved Dec 12 (Frederick, via Koda): the tan TP.123 Hummer is Ronin Dex (TR-123, Aegis-1B); "Violent" is the Hummer Team's unit nickname, now a unit page. Dark grey Hummer = Specter (Aegis-3B). TP.123 / ZJ.E0012 print is factory livery on both. Z.E.R.O-2 tail number carried over from the old Violent entry. Photos pending from Drive staging.
+
+## New pages, Dec 2026
+
+16. **Added Dec 12** (Frederick approved): CIOD, Valkyrie Detachment, Darkstone, Plot H71744AB-2, The Shadowrift Barricade Incident, SPA Access Tunnel. Darkstone and Dragonstone are separate substances (Frederick, Dec 12, per Cortana's canon check); both pages now say so. Still open: the Space Command page says it oversees the CIOD Field Engineering Corps, while the manifest says the CIOD.

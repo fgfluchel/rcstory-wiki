@@ -109,7 +109,9 @@ nav:
       - RMT Strategic Council: units/rmt-strategic-council.md
       - Aegis Command Group: units/aegis-command-group.md
       - CIOD Field Engineering Corps: units/ciod-field-engineering-corps.md
+      - CIOD: units/ciod.md
       - 17th IEG: units/17th-ieg.md
+      - Valkyrie Detachment: units/valkyrie-detachment.md
       - RRGC: units/rrgc.md
       - Assimilators: units/assimilators.md
       - Quantum Heretics: units/quantum-heretics.md
@@ -133,22 +135,26 @@ nav:
       - TitanForge: locations/titanforge.md
       - The Hive: locations/the-hive.md
       - The SPA: locations/the-spa.md
+      - SPA Access Tunnel: locations/spa-access-tunnel.md
       - The Castle: locations/the-castle.md
       - Slice 10904: locations/slice-10904.md
       - Wendaska: locations/wendaska.md
       - DNA Farm: locations/dna-farm.md
       - The Mini-Quarry: locations/the-mini-quarry.md
+      - Plot H71744AB-2: locations/plot-h71744ab-2.md
   - Phenomena:
       - phenomena/index.md
       - Project H: phenomena/project-h.md
       - Rift Zones: phenomena/rift-zones.md
       - Dragonstone: phenomena/dragonstone.md
+      - Darkstone: phenomena/darkstone.md
       - The Fracture: phenomena/the-fracture.md
       - The Gifted: phenomena/the-gifted.md
       - Rift Qualified: phenomena/rift-qualified.md
       - Genesis Numbers: phenomena/genesis-numbers.md
       - Hydraulic Evolution: phenomena/hydraulic-evolution.md
       - The Mulch-Bed Evaluation: phenomena/mulch-bed-evaluation.md
+      - The Shadowrift Barricade Incident: phenomena/shadowrift-barricade-incident.md
   - Music:
       - music/index.md
   - Shop the Rigs: shop.md

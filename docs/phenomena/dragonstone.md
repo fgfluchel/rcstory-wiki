@@ -41,4 +41,6 @@ Almost nobody realizes what they are sitting on, and that is deliberate.
 
 The name "Platonian" was born from a voice-to-text mishearing during a conversation about plutonium isotopes. The mistyped word stuck as the element's name. On screen, the Dragonstone is aquarium landscaping rock.
 
+Not to be confused with [Darkstone](darkstone.md), a separate catalyst mineral despite the similar name.
+
 Related: [Oliphaunt](../characters/oliphaunt.md), [Mûmak](../characters/mumak.md), [The Hive](../locations/the-hive.md).
