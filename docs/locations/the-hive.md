@@ -14,7 +14,7 @@ tags:
 |---|---|
 | Part of | [Mount Titan](mount-titan.md) |
 | Also called | The Underground City, Crawlspace City |
-| Used by | [RMT-Aegis]({U}rmt-aegis.md), [EEC]({U}eastern-european-coalition.md) |
+| Used by | [RMT-Aegis](../units/rmt-aegis.md), [EEC](../units/eastern-european-coalition.md) |
 
 </div>
 
