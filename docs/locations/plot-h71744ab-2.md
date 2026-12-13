@@ -30,4 +30,4 @@ The plot holds a significant concentration of Darkstone, which is exactly why ot
 
 - [Darkstone](../phenomena/darkstone.md)
 - [Quantum Heretics](../units/quantum-heretics.md)
-- [Iron Scorpions](../units/iron-scorpions.md), the crew that was stranded here
+- [17th IEG](../units/17th-ieg.md) (the Iron Scorpions), whose crew was stranded here

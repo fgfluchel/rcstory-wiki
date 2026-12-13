@@ -5,7 +5,7 @@ tags:
   - Logistics
 ---
 
-# 3rd Expeditionary Transport Battalion "Iron Wolves"
+# Humanitarian Logistics Detachment ("Iron Wolves")
 
 <span class="status canon">Confirmed canon</span>
 
@@ -21,7 +21,9 @@ tags:
 
 </div>
 
-The **3rd Expeditionary Transport Battalion**, the **Iron Wolves**, is the military counterpart to the civilian [Empress Transport Brigade](empress-transport-brigade.md). Where the ETB hauls, the Iron Wolves haul under armor: tactical heavy-lift and convoy logistics for the [17th IEG](17th-ieg.md), providing convoy security and moving armored units in support of off-world and interdimensional engineering missions.
+The **Humanitarian Logistics Detachment** (HLD), known by its mascot name the **Iron Wolves**, is the military counterpart to the civilian [Empress Transport Brigade](empress-transport-brigade.md). Where the ETB hauls, the Iron Wolves haul under armor: tactical heavy-lift and convoy logistics for the [17th IEG](17th-ieg.md), providing convoy security and moving armored units in support of off-world and interdimensional engineering missions.
+
+Older drafts call it the 3rd Expeditionary Transport Battalion (3ETB).
 
 ## Culture
 

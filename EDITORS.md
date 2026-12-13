@@ -30,3 +30,13 @@ Open items found while seeding the wiki (Oct 2026). Resolve, then update the pag
 ## New pages, Dec 2026
 
 16. **Added Dec 12** (Frederick approved): CIOD, Valkyrie Detachment, Darkstone, Plot H71744AB-2, The Shadowrift Barricade Incident, SPA Access Tunnel. Darkstone and Dragonstone are separate substances (Frederick, Dec 12, per Cortana's canon check); both pages now say so. Still open: the Space Command page says it oversees the CIOD Field Engineering Corps, while the manifest says the CIOD.
+
+## Brainstorm-doc ingest, Nov–Dec 2026
+
+17. **Iron Scorpions** — resolved Nov 23: the name of the whole 17th IEG, not one crew. The separate page was folded into the 17th IEG page.
+18. **Iron Wolves** — resolved Nov 23: the mascot name of the Humanitarian Logistics Detachment (HLD). The page is now the HLD page; "3rd ETB" is kept as an older name.
+19. **Huxley** — resolved: he is the Huina 1592 (Dec 13). His planned hydraulic upgrade is an MT Model 1/14 EC380 (may change).
+20. **Vantor** — resolved Dec 13: he serves in both the RRGC and the Rocky Recon Interspatial Squad (as FJ Blue).
+21. **17th IEG motto** — "We Build Beyond" kept over the older "We Hold What Others Stand On".
+22. **Aurek's platform** — one old doc calls him an electric excavator; the wiki keeps the Huina 1583 wheel loader.
+23. **Still open** — the Valkyrie Detachment's Huina 1594, 1710 and 1569 have no names; Björn is listed in the Mulch-Bed Evaluation though he reads as a veteran; Aurek's steel accent vs the 17th IEG's white; Aurora 16's members, the I.O.C. acronym, and the RRGC's crest, motto and colours are unnamed.

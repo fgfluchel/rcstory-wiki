@@ -16,7 +16,7 @@ tags:
 | Type | Civilian |
 | Role | Heavy-haul logistics |
 | Works alongside | [17th IEG](17th-ieg.md) |
-| Military counterpart | [3rd Expeditionary Transport Battalion "Iron Wolves"](iron-wolves.md) |
+| Military counterpart | [Humanitarian Logistics Detachment](iron-wolves.md) ("Iron Wolves") |
 
 </div>
 

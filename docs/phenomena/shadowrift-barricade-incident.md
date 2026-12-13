@@ -15,7 +15,7 @@ tags:
 |---|---|
 | Also called | "Shadowrift Incident — Year +1" |
 | Where | [Plot H71744AB-2](../locations/plot-h71744ab-2.md) |
-| Crew | [Iron Scorpions](../units/iron-scorpions.md), [17th IEG](../units/17th-ieg.md) |
+| Unit | [17th IEG](../units/17th-ieg.md), the Iron Scorpions |
 | Behind it | [Quantum Heretics](../units/quantum-heretics.md) |
 
 </div>
@@ -31,7 +31,7 @@ Stranded in [Plot H71744AB-2](../locations/plot-h71744ab-2.md) after a misdialed
 3. [Hangman](../characters/hangman.md) steps in with heavy lifting.
 4. The crew falls back to [the Castle](../locations/the-castle.md).
 
-Nobody on the crew knows yet who placed the barricade, or why. The crew on this deployment earned the nickname the [Iron Scorpions](../units/iron-scorpions.md).
+Nobody on the crew knows yet who placed the barricade, or why.
 
 ## Convoy
 
@@ -45,4 +45,3 @@ The incident is a flash-forward. It takes place a year after the main story begi
 
 - [Darkstone](darkstone.md)
 - [Quantum Heretics](../units/quantum-heretics.md), who placed the barricade
-- [Iron Scorpions](../units/iron-scorpions.md)
