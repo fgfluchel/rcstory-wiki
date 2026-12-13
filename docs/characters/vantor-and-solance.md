@@ -14,6 +14,7 @@ tags:
 | | |
 |---|---|
 | Unit | RRGC (Rapid Response Global Cavalry) |
+| Vantor also serves in | [Rocky Recon Interspatial Squad](../units/rocky-recon-interspatial-squad.md) (FJ Blue) |
 | Affiliation | Joint |
 | Vantor's rig | Blue RGT EX86120 Desert Fox (FJ Cruiser-style body) |
 | Solance's rig | Yellow RGT EX86120 Desert Fox |

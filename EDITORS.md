@@ -26,7 +26,7 @@ Added backstory from the early brainstorm docs only where it doesn't conflict wi
 14. **Iron Scorpions** — resolved (Nov 23): it's the whole 17th IEG. The separate page was folded into the 17th IEG page.
 15. **17th IEG motto** — old docs say "We Hold What Others Stand On". The wiki uses "We Build Beyond" (confirmed 8/25).
 16. **Aurek's platform** — one old doc calls him an electric excavator. The wiki keeps the Huina 1583 wheel loader.
-17. **Vantor's units** — he's in the RRGC (with Solance and Sleipnir) and also FJ Blue in the Rocky Recon Interspatial Squad. Waiting on Frederick.
+17. **Vantor's units** — resolved (Dec 13): he's in both the RRGC and the Rocky Recon Interspatial Squad (as FJ Blue).
 18. **Iron Wolves** — resolved (Nov 23): it's the mascot name of the Humanitarian Logistics Detachment. The page is now the HLD page.
 19. **Huxley and the EC380 arc** — resolved (Nov 23): the MT Model 1/14 EC380 is his planned upgrade (may change). Confirmed (Dec 13): Huxley is the Huina 1592.
 20. **Valkyrie Detachment roster** — the Huina 1594 excavator, 1710 dump hauler and 1569 dozer have no names or pages yet.
