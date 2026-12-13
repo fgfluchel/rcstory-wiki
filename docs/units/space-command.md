@@ -13,8 +13,8 @@ tags:
 | | |
 |---|---|
 | Type | Joint |
-| Oversees | CIOD and all multinational coordination |
+| Oversees | [CIOD](ciod.md) and all multinational coordination |
 
 </div>
 
-**Space Command** is the top-level umbrella that oversees political, civilian, scientific and multinational coordination for the whole setting. It sits above the [CIOD Field Engineering Corps](ciod-field-engineering-corps.md).
+**Space Command** is the top-level umbrella that oversees political, civilian, scientific and multinational coordination for the whole setting. It sits above the [CIOD](ciod.md), the Covert Interspatial Operations Division.

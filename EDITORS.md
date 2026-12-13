@@ -29,7 +29,7 @@ Open items found while seeding the wiki (Oct 2026). Resolve, then update the pag
 
 ## New pages, Dec 2026
 
-16. **Added Dec 12** (Frederick approved): CIOD, Valkyrie Detachment, Darkstone, Plot H71744AB-2, The Shadowrift Barricade Incident, SPA Access Tunnel. Darkstone and Dragonstone are separate substances (Frederick, Dec 12, per Cortana's canon check); both pages now say so. Still open: the Space Command page says it oversees the CIOD Field Engineering Corps, while the manifest says the CIOD.
+16. **Added Dec 12** (Frederick approved): CIOD, Valkyrie Detachment, Darkstone, Plot H71744AB-2, The Shadowrift Barricade Incident, SPA Access Tunnel. Darkstone and Dragonstone are separate substances (Frederick, Dec 12, per Cortana's canon check); both pages now say so. Space Command page corrected Dec 13 to oversee the CIOD, matching the manifest (Frederick).
 
 ## Brainstorm-doc ingest, Nov–Dec 2026
 
