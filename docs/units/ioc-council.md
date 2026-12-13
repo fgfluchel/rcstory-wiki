@@ -2,6 +2,7 @@
 tags:
   - Unit
   - Civilian
+  - Oversight
 ---
 
 # I.O.C. Council
@@ -12,19 +13,14 @@ tags:
 
 | | |
 |---|---|
-| Type | Civilian oversight authority |
-| Fleet | Exotic cars: McLaren, GT3 RS, Chiron, Aventador |
+| Type | Civilian |
+| Role | Observes, evaluates and reports |
+| Makeup | Exotic RC vehicles |
 
 </div>
 
-The **I.O.C. Council** is the civilian oversight body in the pilot episode. It observes, evaluates and reports, but it doesn't command. Its members are exotic supercars.
+The **I.O.C. Council** is the civilian oversight body for the pilot episode. It observes, evaluates and reports, but it does not command.
 
-Low and built for pavement, the Council can't go off-road, so it waits at the transfer point rather than following the convoy into the Cloverfields.
+It is composed of exotic vehicles: a McLaren, a GT3 RS, a Chiron and an Aventador. They are low-clearance and built for pavement, so they can't follow the convoy off-road into the Cloverfields. They wait at the transfer point instead.
 
-What "I.O.C." stands for hasn't been settled yet.
-
-## Connections
-
-- [Castle Police](castle-police.md)
-- [K2](../characters/k2.md)
-- [Aurora 16](aurora-16.md)
+Related: [K2](../characters/k2.md), [Aurora 16](aurora-16.md), [Castle Police](castle-police.md).

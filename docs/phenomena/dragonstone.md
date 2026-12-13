@@ -1,40 +1,46 @@
 ---
 tags:
   - Phenomenon
+  - Dragonstone
 ---
 
 # Dragonstone
 
-<span class="status wip">Dossier in progress</span>
+<span class="status canon">Confirmed canon</span>
 
 <div class="infobox" markdown>
 
 | | |
 |---|---|
 | Formal name | Platonian-142 (Pt-142) |
-| Codename | DS-142 |
-| Found in | [Slice 10904]({L}slice-10904.md) |
+| Street name | "Dragon Stone" (DS-142) |
+| Found at | Slice 10904, inside physics-reinforced boulders |
 
 </div>
 
-**Dragonstone**, formally **Platonian-142** (Pt-142) and known on the black market as "Dragon Stone" (codename DS-142), is a quantum-reactive exotic mineral. It's found buried inside physics-reinforced boulders in [Slice 10904](../locations/slice-10904.md).
+**Dragonstone** is a quantum-reactive exotic mineral buried inside physics-reinforced boulders at [Slice 10904](../locations/slice-10904.md). Formally it is **Platonian-142** (Pt-142). On the street and the black market it is simply "Dragon Stone."
 
-It powers and stabilizes [the Rift](rift-zones.md) itself. Without it, the Rift would collapse and the slices would drift apart. When excited it gives off a blue-white, dragon-shaped halo, and when overcharged it reportedly "growls" with a low-frequency resonance.
+## Properties
 
-Dragonstone is a different substance from [Darkstone](darkstone.md).
+- Comparable in energy density to naquadah.
+- Emits a blue-white, draconic Cherenkov halo when excited.
+- Reportedly **growls** (a low-frequency resonance) when overcharged.
+- **Powers and stabilizes the Shadow Rift itself.** Without it, the Rift would collapse and the slices would drift apart.
 
 ## Who wants it
 
-- The [DNA Farm](../locations/dna-farm.md) trains crews and hardware to survive Slice 10904 long enough to extract it safely.
-- [The Mechanized](../units/the-mechanized.md) have none of their own and hunt it across the slices.
-- The [Assimilators](../units/assimilators.md)' home planet is made of it, so they don't need it.
-- Other Rift-aware civilizations hide their deposits behind illusions and dimensional cloaking. It's sold on the black market as shards, scales, cores, or smuggled inside fake geodes.
+| Faction | Relationship |
+|---|---|
+| [Assimilators](../units/assimilators.md) | Their home planet is made of it; they don't need to hunt it |
+| [The Mechanized](../units/the-mechanized.md) | Hunt it across the slices and try to steal it |
+| [DNA Farm](../locations/dna-farm.md) | Runs the extraction operation at [The Mini-Quarry](../locations/the-mini-quarry.md) |
 
-## The joke
+Almost nobody realizes what they are sitting on, and that is deliberate.
 
-On screen, Dragonstone looks like ordinary landscaping rock. Almost nobody realizes what they're sitting on. The name "Platonian" came from a voice-to-text slip during a conversation about plutonium.
+## Behind the scenes
 
-## Connections
+The name "Platonian" was born from a voice-to-text mishearing during a conversation about plutonium isotopes. The mistyped word stuck as the element's name. On screen, the Dragonstone is aquarium landscaping rock.
 
-- [Mûmak](../characters/mumak.md) and [Oliphaunt](../characters/oliphaunt.md)
-- [The Hive](../locations/the-hive.md)
+Not to be confused with [Darkstone](darkstone.md), a separate catalyst mineral despite the similar name.
+
+Related: [Oliphaunt](../characters/oliphaunt.md), [Mûmak](../characters/mumak.md), [The Hive](../locations/the-hive.md).

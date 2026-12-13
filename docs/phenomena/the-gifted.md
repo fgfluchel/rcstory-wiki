@@ -12,13 +12,11 @@ tags:
 
 | | |
 |---|---|
-| Type | Rare dimensional trait |
-| Amplified by | [Darkstone](darkstone.md) |
+| Ability | Actively dialing a destination through the Shadowrift |
+| Related | [Project H](project-h.md) |
 
 </div>
 
-**The Gifted** are rare individuals who can actively "dial" a destination through the Shadowrift instead of just passing through it. Project H clones inherit the trait, which is the reason [Project H](project-h.md) exists.
+**The Gifted** are rare individuals, along with [Project H](project-h.md) clones who inherit the trait, who can actively "dial" or choose a destination through the Shadowrift instead of traveling through it passively.
 
-[Darkstone](darkstone.md) amplifies the ability. The Gifted can also sense Darkstone concentrations and detect sabotage of the Rift.
-
-[Konk](../characters/konk.md) is a Gifted Variant. The [Quantum Heretics](../units/quantum-heretics.md) try to capture the Gifted, and they're rumored to be able to corrupt one through "quantum brainwashing."
+Darkstone amplifies the ability. The Gifted can also sense Darkstone concentrations and detect sabotage of the Rift. That makes them a prime target for the [Quantum Heretics](../units/quantum-heretics.md).

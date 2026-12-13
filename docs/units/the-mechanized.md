@@ -12,13 +12,22 @@ tags:
 
 | | |
 |---|---|
-| Type | Antagonist · AI robotic swarm |
-| Wants | [Dragonstone]({P}dragonstone.md) |
+| Type | Antagonist |
+| Nature | AI robotic swarm |
+| Seeking | [Dragonstone](../phenomena/dragonstone.md) |
 
 </div>
 
-**The Mechanized** are a hostile AI robotic swarm, less advanced than the [Assimilators](assimilators.md). Unlike the Assimilators, they have no native supply of [Dragonstone](../phenomena/dragonstone.md), so they hunt for it across the slices and steal it.
+**The Mechanized** are a hostile AI robotic swarm, less advanced than the [Assimilators](assimilators.md). They hunt across the slices for [Dragonstone](../phenomena/dragonstone.md) (Platonian-142).
 
-Along the way they assimilate simple electrical systems to grow their numbers while they search for Shadow Rift portals that lead to Dragonstone deposits. They're a big reason Rift-aware civilizations hide their Dragonstone so carefully, behind illusions and dimensional cloaking.
+Unlike the Assimilators, whose home planet is made of the mineral, The Mechanized have no native supply and must steal it. They use whatever resources and technology they can find, assimilating simple electrical systems along the way to grow their numbers as they search for Shadow Rift portals that lead to Dragonstone deposits.
 
-They act as a swarm, not as individual characters.
+Their presence is a major reason that Rift-aware civilizations guard and hide their Dragonstone so carefully.
+
+## Three separate threats
+
+| Faction | Driven by |
+|---|---|
+| [Assimilators](assimilators.md) | Need for other resources and technology; unlimited native Dragonstone |
+| **The Mechanized** | Theft of Dragonstone they lack |
+| [Quantum Heretics](quantum-heretics.md) | Ideology: supremacist and exterminationist |

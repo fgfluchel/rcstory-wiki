@@ -2,36 +2,38 @@
 tags:
   - Unit
   - Civilian
+  - Logistics
 ---
 
 # Empress Transport Brigade
 
-<span class="status wip">Dossier in progress</span>
+<span class="status canon">Confirmed canon</span>
 
 <div class="infobox" markdown>
 
 | | |
 |---|---|
-| Short name | ETB |
-| Type | Civilian · heavy-haul logistics |
-| Works with | [17th IEG](17th-ieg.md) |
-| Rigs | Scania heavy haulers |
+| Type | Civilian |
+| Role | Heavy-haul logistics |
+| Works alongside | [17th IEG](17th-ieg.md) |
+| Military counterpart | [Humanitarian Logistics Detachment](iron-wolves.md) ("Iron Wolves") |
 
 </div>
 
-The **Empress Transport Brigade** (ETB) is the civilian logistics arm of the "Stargate" program (an informal name that isn't final). Its high-clearance, high-prestige civilian contractors run heavy-haul Scania rigs alongside the military, but not under military command.
+The **Empress Transport Brigade** (ETB) is the civilian logistics arm of the interdimensional program: high-clearance, high-prestige contractors who run heavy-haul Scania rigs alongside, but not under, military command.
 
-Its culture is immaculate rigs and elite drivers: the NASA contractors of this universe, but with Scania V8s and attitude.
+## Sub-elements
 
-## Divisions
+- **Heavy Civilian Haul Division**
+- **Rapid Response Logistics Cell**
+- **Civilian Gate Transit Support**
 
-- Heavy Civilian Haul Division
-- Rapid Response Logistics Cell
-- Civilian Gate Transit Support
+## Culture
+
+Immaculate rigs, elite drivers, and a quiet certainty that they are the best at what they do. Think of them as the program's elite space-agency contractors, but with Scania V8s and attitude.
 
 ## Known members
 
-- [Pug](../characters/pug.md) (Unit 1501G1), lead hauler
-- [Hangman](../characters/hangman.md) (1572CR1), crane
-
-Its military counterpart is the [Humanitarian Logistics Detachment](humanitarian-logistics-detachment.md), the "Iron Wolves".
+- [Pug](../characters/pug.md) — Scania hauler
+- [Hangman](../characters/hangman.md) — crane
+- [Scania](../characters/scania.md)

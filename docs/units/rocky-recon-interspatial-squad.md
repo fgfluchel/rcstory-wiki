@@ -2,6 +2,8 @@
 tags:
   - Unit
   - Military
+  - Recon
+  - Rocky Recon
 ---
 
 # Rocky Recon Interspatial Squad
@@ -12,13 +14,16 @@ tags:
 
 | | |
 |---|---|
-| Type | Military · FJ-class light recon |
+| Type | Military |
+| Built around | FJ Cruiser-class crawlers |
 
 </div>
 
-The **Rocky Recon Interspatial Squad** is a light recon unit built around FJ Cruiser-class crawlers. It is a different team from the [Crushers 3rd Rift Recon Team](crushers-3rd-rift-recon-team.md) ("Rocky Recon"), despite the similar names.
+The **Rocky Recon Interspatial Squad** is a light recon unit built around FJ Cruiser-class crawlers. It is a separate unit from the [Crushers 3rd Rift Recon Team](crushers-3rd-rift-recon-team.md), even though both are casually called "Rocky Recon."
 
 ## Roster
 
-- FJ Yellow — primary point scout (see [minor characters](../characters/minor-characters.md))
-- FJ Blue — recon overwatch. This is [Vantor](../characters/vantor-and-solance.md), who also serves with the [RRGC](rrgc.md).
+| Callsign | Member | Role |
+|---|---|---|
+| FJ Yellow | FJ Yellow (see [Minor characters](../characters/minor-characters.md)) | Primary point scout |
+| FJ Blue | [Vantor](../characters/vantor-and-solance.md) | Recon overwatch |

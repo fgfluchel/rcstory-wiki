@@ -13,13 +13,8 @@ tags:
 | | |
 |---|---|
 | Type | Joint |
-| Role | Unified strategic command |
-| Oversees | [CIOD](ciod.md) |
+| Oversees | CIOD and all multinational coordination |
 
 </div>
 
-**Space Command** is the unified strategic command at the top of the chain. It handles political, civilian, scientific and multinational coordination for the whole setting, and it sits above [CIOD](ciod.md).
-
-## Chain of command
-
-Space Command → [CIOD](ciod.md) → [17th IEG](17th-ieg.md) → [RMT-Aegis](rmt-aegis.md)
+**Space Command** is the top-level umbrella that oversees political, civilian, scientific and multinational coordination for the whole setting. It sits above the [CIOD Field Engineering Corps](ciod-field-engineering-corps.md).

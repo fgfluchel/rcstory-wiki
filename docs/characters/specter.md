@@ -7,7 +7,7 @@ tags:
 
 # Specter
 
-<span class="status wip">Dossier in progress</span>
+<span class="status canon">Confirmed canon</span>
 
 <div class="infobox" markdown>
 
@@ -25,7 +25,7 @@ tags:
 
 Its dark grey finish absorbs Rift-light better than camouflage, which makes it nearly invisible in dimensional haze. A later **Shadow Variant** retrofit adds a winch.
 
-Specter pairs with [Violent](violent.md). See the full roster on [Rowan Hale Abrams](rowan-hale-abrams.md#rmt-aegis-roster).
+Specter pairs with [Ronin Dex](ronin-dex.md); together they are the Hummer Team, nicknamed [Violent](../units/violent.md). The "TP.123 / ZJ.E0012" body print is factory livery shared by both trucks, not a character marker. See the full roster on [Rowan Hale Abrams](rowan-hale-abrams.md#rmt-aegis-roster).
 
 ## Get the rig
 

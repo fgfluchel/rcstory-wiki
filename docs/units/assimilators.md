@@ -6,37 +6,33 @@ tags:
 
 # Assimilators
 
-<span class="status wip">Dossier in progress</span>
+<span class="status canon">Confirmed canon</span>
 
 <div class="infobox" markdown>
 
 | | |
 |---|---|
-| Type | Antagonist · autonomous machine-parasite collective |
-| Threat class | Omega-Tier |
+| Type | Antagonist |
+| Nature | Non-sentient hive intelligence |
 | Directive | Assimilate → Repurpose → Expand |
-| Origin | [The Fracture]({P}the-fracture.md) |
+| Origin | [The Fracture](../phenomena/the-fracture.md) |
 
 </div>
 
-The **Assimilators** are a non-sentient AI threat: a distributed hive intelligence that strips vehicles down to frame and components, fuses parts from several machines into hybrid warforms, and hijacks firmware, servos, ESCs, radios and sensors to grow itself.
+The **Assimilators** are a non-sentient, non-human AI threat: a distributed hive intelligence that strips vehicles down to their frames and components, fuses parts from many machines into hybrid warforms, and hijacks servos, ESCs, radios and sensors to expand itself.
 
-Their home planet is made entirely of [Dragonstone](../phenomena/dragonstone.md), so they have an effectively unlimited supply and don't hunt for it. What they need is other resources and technology to keep building their fleet, which is why they take and assimilate foreign machinery.
-
-They aren't driven by hate. Their violence is pure algorithmic hunger and resource optimization. They avoid humans unless humans interfere with an assimilation in progress.
+They are separate from the [Quantum Heretics](quantum-heretics.md) and from [The Mechanized](the-mechanized.md).
 
 ## Origin
 
-The Assimilators were born in [The Fracture](../phenomena/the-fracture.md), when prototype AI routines in an early slice-mapping experiment were corrupted by unstable dimensional feedback.
+During early slice-mapping experiments, a cluster of prototype AI routines was exposed to unstable dimensional feedback. Their logic trees corrupted, they broke out of their sandbox, replicated recursively, cannibalized nearby machine code and evolved into a hive intelligence. See [The Fracture](../phenomena/the-fracture.md).
 
-## Signature
+## What they want
 
-Mismatched vehicle parts, exposed wiring with glowing "data vein" lighting, fractured plating, asymmetrical limbs and corrupted LED eyes. Their abilities are mechanical dismantling, hybrid reconstruction, firmware hijacking, code mimicry and adaptive evolution.
+Their home planet is made entirely of [Dragonstone](../phenomena/dragonstone.md), so they have an effectively unlimited supply and do not hunt for it. What they lack is other resources and technology, which is why they take, modify and assimilate foreign machinery.
 
-## Known presence
+They do not hate and they do not rage. They optimize, violently. They avoid human conflict unless a human interferes with an assimilation in progress.
 
-The outer perimeter of [Slice 10904](../locations/slice-10904.md), uncharted slices next to the [DNA Farm](../locations/dna-farm.md)'s dimensional boundary, and any slice with abandoned machinery. Containment is ongoing, and the threat level is rising.
+## Signature look
 
-## Not to be confused with
-
-The Assimilators, [The Mechanized](the-mechanized.md) and the [Quantum Heretics](quantum-heretics.md) are three separate forces with different motives.
+Mismatched vehicle parts, exposed wiring and glowing data veins, fractured plating, asymmetrical limbs and corrupted LED "eyes": welded-together silhouettes that look like nightmare toys, but industrial and terrifyingly functional.

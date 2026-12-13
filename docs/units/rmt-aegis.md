@@ -6,23 +6,20 @@ tags:
 
 # RMT-Aegis
 
-<span class="status wip">Dossier in progress</span>
+<span class="status canon">Confirmed canon</span>
 
 <div class="infobox" markdown>
 
 | | |
 |---|---|
-| Full name | Recon Mobility Team — Aegis |
-| Type | Military · armored recon |
-| Parent | [17th IEG](17th-ieg.md) |
+| Type | Military |
+| Nested in | [17th IEG](17th-ieg.md) |
+| Commander | [Lt. Col. Rowan Hale Abrams](../characters/rowan-hale-abrams.md) ("Aegis Actual") |
 | Size | 6–12 vehicles, 12–24 personnel |
-| Commander | [Lt. Col. Rowan Hale Abrams]({C}rowan-hale-abrams.md), "Aegis Actual" |
 
 </div>
 
-**RMT-Aegis** is a squad-sized armored recon element nested inside the [17th IEG](17th-ieg.md). It runs light armor, Hummers and scout vehicles for perimeter security, rapid extraction, escort and dimensional-entry support.
-
-It is a field team, separate from the higher [Aegis Command Group](aegis-command-group.md).
+**RMT-Aegis** is a squad-sized armored recon element nested inside the [17th IEG](17th-ieg.md). Light armor, Hummers and scout vehicles handle perimeter security, rapid extraction, escort duty and dimensional-entry support.
 
 ## Fleet
 
@@ -30,15 +27,15 @@ It is a field team, separate from the higher [Aegis Command Group](aegis-command
 |---|---|
 | Aegis-Actual | [HOTEL-1](../characters/hotel-1.md) |
 | Aegis-1 | [Winfield Actual](../characters/winfield-actual.md) |
-| Aegis-1B | [Violent](../characters/violent.md) |
+| Aegis-1B | [Ronin Dex](../characters/ronin-dex.md) |
 | Aegis-3 | [Stone](../characters/stone.md) |
 | Aegis-3B | [Specter](../characters/specter.md) |
-| Aegis-4 | [Brady](../characters/brady.md) |
+
+Ronin Dex and Specter together are the Hummer Team, nicknamed [Violent](violent.md).
+| Aegis-4 | [Brady](../characters/brady.md) (reassigned to [Castle Police](castle-police.md)) |
 | Aegis-4B | [Sherman Actual](../characters/sherman-actual.md) |
 | Aegis-5 | [Leopard Actual](../characters/leopard-actual.md) |
 
-## The Rift Arrival Sequence
+## Why it exists
 
-A planned shot that doubles as an in-universe moment: the fleet driving one at a time out of a leafy wood-line trail, as the 17th IEG materializes from dimensional transit. Stone leads, then Violent and Specter, and the heavy armor (Winfield Actual, Leopard Actual, HOTEL-1) closes it out for visual weight.
-
-The team operates out of [The Hive](../locations/the-hive.md) for Rift monitoring, vehicle staging and SPA node access.
+RMT-Aegis, like the 17th IEG, exists because of [The Rift](../phenomena/rift-zones.md). It reports through the [Aegis Command Group](aegis-command-group.md).

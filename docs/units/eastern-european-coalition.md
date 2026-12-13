@@ -4,7 +4,7 @@ tags:
   - Joint
 ---
 
-# Eastern European Coalition
+# Eastern European Coalition (EEC)
 
 <span class="status wip">Dossier in progress</span>
 
@@ -12,18 +12,14 @@ tags:
 
 | | |
 |---|---|
-| Short name | EEC |
-| Type | Joint · allied armored division |
-| Motto | "Steel Unites the East" |
-| Base | Sector V-17, The Hive Sub-Complex |
+| Type | Joint |
+| Formed after | The Wendaska Accords |
+| Specialty | Heavy transport, missile systems, cold-region logistics |
 
 </div>
 
-The **Eastern European Coalition** (EEC) is a joint armored division formed after the **Wendaska Accords**. It represents a unified Eastern Front alliance under one banner and specializes in heavy transport, missile systems and cold-region logistics. Its motto is **"Steel Unites the East."**
+The **Eastern European Coalition** is a joint armored division formed after the **Wendaska Accords**. It is a unified Eastern Front alliance, with Russian, Ukrainian, Polish, Czech and Baltic influences under a single banner.
 
-Its primary base is Sector V-17, in [The Hive](../locations/the-hive.md) Sub-Complex. Its vehicles include the WPL C8815 tractor.
+It specializes in heavy transport, missile systems and cold-region logistics. Its vehicles include the WPL C8815 tractor.
 
-## Connections
-
-- [Leopard Actual](../characters/leopard-actual.md) and its operator, Captain Rhea Voss, the Coalition liaison
-- [The Hive](../locations/the-hive.md)
+Related: [Leopard Actual](../characters/leopard-actual.md), [Wendaska](../locations/wendaska.md).

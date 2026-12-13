@@ -1,10 +1,10 @@
 ---
 tags:
   - Unit
-  - Military
+  - Law Enforcement
 ---
 
-# Castle Police
+# Castle Police (Installation PD)
 
 <span class="status wip">Dossier in progress</span>
 
@@ -12,16 +12,18 @@ tags:
 
 | | |
 |---|---|
-| Also called | Installation PD |
-| Division | Traffic Control |
-| Jurisdiction | [Slice 10904]({L}slice-10904.md) |
+| Type | Installation police |
+| Role | The lawful bridge between the civilian world and the SPA world |
+| Notable member | [Brady](../characters/brady.md) |
 
 </div>
 
-**Castle Police** (Installation PD) is the lawful bridge between the civilian world and the SPA world. Its Traffic Control Division secures intersections, stops civilian traffic, gives the convoy right of way, and keeps routes clear for major operations such as B-36 redeployments and Scania transfer runs.
+**Castle Police**, also called the **Installation PD**, is the lawful bridge between the civilian world and the SPA world. It secures intersections, stops civilian traffic, gives the convoy right-of-way, and keeps routes clear for major operations such as the B-36 redeployment and Scania transfer runs.
 
-It's a separate, official authority. It isn't part of the convoy, the rookies or [K2](../characters/k2.md)'s patrol.
+It is not part of the convoy, the rookies, or [K2](../characters/k2.md)'s patrol. It is a separate, official authority.
 
-## In the pilot
+## Known members
 
-Castle PD blocks the intersection as the Kickstarter convoy rolls through, while the [I.O.C. Council](ioc-council.md) waits at the transfer point.
+- [Brady](../characters/brady.md): reassigned here from the Aegis roster, because his light bar can't be turned off. That's a problem on a tactical team, and an asset for police.
+
+Related: [Slice 10904](../locations/slice-10904.md), [I.O.C. Council](ioc-council.md).

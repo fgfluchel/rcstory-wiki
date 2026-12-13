@@ -1,6 +1,7 @@
 ---
 tags:
   - Location
+  - Darkstone
 ---
 
 # Plot H71744AB-2
@@ -12,10 +13,21 @@ tags:
 | | |
 |---|---|
 | Type | Warzone dimension |
-| Contains | A major Darkstone concentration |
+| Notable for | A large Darkstone concentration |
+| Reached by | Accident, through a Shadowrift misdial |
 
 </div>
 
-**Plot H71744AB-2** is a hostile dimension next to a warzone. The [17th IEG](../units/17th-ieg.md) arrived there by accident, after a Shadowrift misdial caused by a [Darkstone](../phenomena/darkstone.md) flare, while on what was meant to be a humanitarian mission: building an irrigation creek for a friendly ally.
+**Plot H71744AB-2** is a hostile dimension on the edge of a warzone. The [17th IEG](../units/17th-ieg.md) never meant to go there. They were on a humanitarian mission, building an irrigation creek for a friendly ally, when a [Darkstone](../phenomena/darkstone.md) flare threw off their Shadowrift dial and dropped them here instead.
 
-It holds a significant Darkstone concentration, and it's where the [Shadowrift Barricade Incident](../phenomena/shadowrift-barricade-incident.md) happens. A future mission, **Operation Dark Retrieval**, is planned: a fully armored return to secure the Darkstone before the [Quantum Heretics](../units/quantum-heretics.md) can weaponize it, and to find out who placed the barricade.
+The plot holds a significant concentration of Darkstone, which is exactly why others are interested in it.
+
+## Events here
+
+- [The Shadowrift Barricade Incident](../phenomena/shadowrift-barricade-incident.md), where the crew finds its way home blocked
+
+## Connections
+
+- [Darkstone](../phenomena/darkstone.md)
+- [Quantum Heretics](../units/quantum-heretics.md)
+- [17th IEG](../units/17th-ieg.md) (the Iron Scorpions), whose crew was stranded here

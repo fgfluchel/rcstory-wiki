@@ -19,17 +19,24 @@ Open items found while seeding the wiki (Oct 2026). Resolve, then update the pag
 12. **No page yet** — RMT-Aegis, Iron Scorpions, Empress Transport Brigade, Valkyrie Detachment, Crushers 3rd Rift Recon Team and Eastern European Coalition need unit pages.
 13. **Resolved** — K2 is the Segway robotic lawnmower. Oliphaunt is the Volvo articulated dump truck (also the "Volvo Arty Dumptruck" cargo).
 
-## Brainstorm-doc ingest, Nov 2026
+## Brady, Dec 2026
 
-Added backstory from the early brainstorm docs only where it doesn't conflict with the wiki. These conflicts were left as the wiki has them, for Frederick to rule on:
+14. **Brady** — resolved Dec 11: the light-bar "malfunction" is a rig quirk (the lights can't be turned off), not a fault. Because that isn't tactical, Frederick moved Brady off the Aegis roster to Castle Police. Added to the page. The neighbors' first names behind the name origin stay off the public page. Photos are pending from Drive staging.
 
-14. **Iron Scorpions** — resolved (Nov 23): it's the whole 17th IEG. The separate page was folded into the 17th IEG page.
-15. **17th IEG motto** — old docs say "We Hold What Others Stand On". The wiki uses "We Build Beyond" (confirmed 8/25).
-16. **Aurek's platform** — one old doc calls him an electric excavator. The wiki keeps the Huina 1583 wheel loader.
-17. **Vantor's units** — resolved (Dec 13): he's in both the RRGC and the Rocky Recon Interspatial Squad (as FJ Blue).
-18. **Iron Wolves** — resolved (Nov 23): it's the mascot name of the Humanitarian Logistics Detachment. The page is now the HLD page.
-19. **Huxley and the EC380 arc** — resolved (Nov 23): the MT Model 1/14 EC380 is his planned upgrade (may change). Confirmed (Dec 13): Huxley is the Huina 1592.
-20. **Valkyrie Detachment roster** — the Huina 1594 excavator, 1710 dump hauler and 1569 dozer have no names or pages yet.
-21. **Björn in the Mulch-Bed Evaluation** — the manifest lists him among those being sorted, though he reads as a veteran elsewhere.
-22. **Aurek's colours** — his accent is burnished steel; the 17th IEG's third colour is white. Minor.
-23. **Still unnamed** — Aurora 16's four members, the I.O.C. acronym, and the RRGC's crest, motto and colours.
+## Hummers, Dec 2026
+
+15. **Ronin Dex / Violent** — resolved Dec 12 (Frederick, via Koda): the tan TP.123 Hummer is Ronin Dex (TR-123, Aegis-1B); "Violent" is the Hummer Team's unit nickname, now a unit page. Dark grey Hummer = Specter (Aegis-3B). TP.123 / ZJ.E0012 print is factory livery on both. Z.E.R.O-2 tail number carried over from the old Violent entry. Photos pending from Drive staging.
+
+## New pages, Dec 2026
+
+16. **Added Dec 12** (Frederick approved): CIOD, Valkyrie Detachment, Darkstone, Plot H71744AB-2, The Shadowrift Barricade Incident, SPA Access Tunnel. Darkstone and Dragonstone are separate substances (Frederick, Dec 12, per Cortana's canon check); both pages now say so. Still open: the Space Command page says it oversees the CIOD Field Engineering Corps, while the manifest says the CIOD.
+
+## Brainstorm-doc ingest, Nov–Dec 2026
+
+17. **Iron Scorpions** — resolved Nov 23: the name of the whole 17th IEG, not one crew. The separate page was folded into the 17th IEG page.
+18. **Iron Wolves** — resolved Nov 23: the mascot name of the Humanitarian Logistics Detachment (HLD). The page is now the HLD page; "3rd ETB" is kept as an older name.
+19. **Huxley** — resolved: he is the Huina 1592 (Dec 13). His planned hydraulic upgrade is an MT Model 1/14 EC380 (may change).
+20. **Vantor** — resolved Dec 13: he serves in both the RRGC and the Rocky Recon Interspatial Squad (as FJ Blue).
+21. **17th IEG motto** — "We Build Beyond" kept over the older "We Hold What Others Stand On".
+22. **Aurek's platform** — one old doc calls him an electric excavator; the wiki keeps the Huina 1583 wheel loader.
+23. **Still open** — the Valkyrie Detachment's Huina 1594, 1710 and 1569 have no names; Björn is listed in the Mulch-Bed Evaluation though he reads as a veteran; Aurek's steel accent vs the 17th IEG's white; Aurora 16's members, the I.O.C. acronym, and the RRGC's crest, motto and colours are unnamed.

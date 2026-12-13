@@ -13,23 +13,34 @@ tags:
 
 | | |
 |---|---|
-| Type | Military · rapid terrain response, airborne engineering |
-| Parent | [17th IEG](17th-ieg.md) |
-| Leader | [Valkyrie]({C}valkyrie.md) |
-| Motto | "We Rise Where Others Fall" |
+| Type | Military, rapid terrain response and airborne engineering |
+| Part of | [17th IEG](17th-ieg.md) |
+| Squad leader | [Valkyrie](../characters/valkyrie.md) |
+| Motto | "We Rise Where Others Fall." |
+| Symbol | A winged spanner crossing a stabilizer blade, inside a faint halo |
 
 </div>
 
-The **Valkyrie Detachment** is a fast-deploying airborne detachment of the [17th IEG](17th-ieg.md). It was formed to enter unstable [rift zones](../phenomena/rift-zones.md) before ground teams can mobilize, and it is the first hybrid unit to combine rotor-wing recon with mechanized terrain control. Its motto is **"We Rise Where Others Fall."**
+The **Valkyrie Detachment** is a fast-deploying airborne team of the [17th IEG](17th-ieg.md). It was formed to get into unstable [rift zones](../phenomena/rift-zones.md) before the ground teams can mobilize, and it is the first hybrid unit to pair rotor-wing recon with mechanized terrain control.
 
-## Composition
+## Roster
 
-- [Valkyrie](../characters/valkyrie.md)'s MD-500 — squad leader and aerial overwatch
-- [Aurek](../characters/aurek.md) ("Stonehand") — foundation specialist
-- A Huina 1594 excavator — rift breach and trenching
-- A Huina 1710 dump hauler
-- A Huina 1569 bulldozer — surface reformation
+| Member | Rig | Role |
+|---|---|---|
+| [Valkyrie](../characters/valkyrie.md) | MD-500 micro heli | Squad leader and aerial overwatch |
+| [Aurek](../characters/aurek.md) "Stonehand" | Huina 1583 wheel loader | Foundation specialist |
+| Excavator | Huina 1594 | Rift breaching and trenching |
+| Dump hauler | Huina 1710 | Hauling |
+| Bulldozer | Huina 1569 | Surface reformation |
 
-## Symbol and principles
+## Principles
 
-A winged spanner crossing a stabilizer blade, encircled by a faint halo. Its principles: speed over mass, precision over power, honor over glory.
+- Speed over mass.
+- Precision over power.
+- Honor over glory.
+
+## Connections
+
+- [17th IEG](17th-ieg.md), its parent unit
+- [Valkyrie](../characters/valkyrie.md), its pilot and squad leader
+- [Aurek](../characters/aurek.md), its foundation specialist

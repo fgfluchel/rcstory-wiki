@@ -1,29 +1,35 @@
 ---
 tags:
   - Unit
-  - Civilian
+  - Recon
   - Rocky Recon
 ---
 
 # Crushers 3rd Rift Recon Team
 
-<span class="status wip">Dossier in progress</span>
+<span class="status canon">Confirmed canon</span>
 
 <div class="infobox" markdown>
 
 | | |
 |---|---|
-| Nickname | Rocky Recon |
-| Type | Civilian · heavy breach, rescue and hazard ops |
+| Type | Civilian |
+| Also known as | Rocky Recon |
+| Specialty | Heavy breach entry, rescue and extraction, hazard-zone terrain |
 
 </div>
 
-The **Crushers 3rd Rift Recon Team** is the formal name of the team known as **Rocky Recon**. It handles heavy breach entry, rescue and extraction, and hazard-zone terrain operations.
-
-It is a different team from the [Rocky Recon Interspatial Squad](rocky-recon-interspatial-squad.md), despite the similar names.
+The **Crushers 3rd Rift Recon Team** is the full, formal designation of the team commonly called **Rocky Recon**. It is built for heavy breach entry, rescue and extraction, and operations in hazardous terrain.
 
 ## Roster
 
-- [Hulk](../characters/hulk.md), the Green Crusher — heavy breach entry
-- [Ole Red](../characters/ole-red.md) — rescue and extraction
-- [Yellow Crusher](../characters/yellow-crusher.md) — hazard-zone operations
+| Callsign | Member | Role |
+|---|---|---|
+| Green Crusher | [Hulk](../characters/hulk.md) | Heavy breach entry |
+| Red Crusher | [Ole Red](../characters/ole-red.md) | Rescue and extraction |
+| Yellow Crusher | [Yellow Crusher](../characters/yellow-crusher.md) | Hazard-zone operations |
+
+Hulk and Ole Red are brothers.
+
+!!! note
+    The [Rocky Recon Interspatial Squad](rocky-recon-interspatial-squad.md) is a separate unit.

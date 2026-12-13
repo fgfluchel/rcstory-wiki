@@ -2,9 +2,10 @@
 tags:
   - Phenomenon
   - Event
+  - Darkstone
 ---
 
-# Shadowrift Barricade Incident
+# The Shadowrift Barricade Incident
 
 <span class="status wip">Dossier in progress</span>
 
@@ -12,27 +13,35 @@ tags:
 
 | | |
 |---|---|
-| Also called | Shadowrift Incident — Year +1 |
-| Where | [Plot H71744AB-2]({L}plot-h71744ab-2.md) |
+| Also called | "Shadowrift Incident — Year +1" |
+| Where | [Plot H71744AB-2](../locations/plot-h71744ab-2.md) |
 | Unit | [17th IEG](../units/17th-ieg.md), the Iron Scorpions |
+| Behind it | [Quantum Heretics](../units/quantum-heretics.md) |
 
 </div>
 
-The **Shadowrift Barricade Incident** is a flash-forward, set a year ahead of the main story.
+**The Shadowrift Barricade Incident** is the moment the [17th IEG](../units/17th-ieg.md) crew realizes that something is working against them on purpose.
 
-On a humanitarian mission in [Plot H71744AB-2](../locations/plot-h71744ab-2.md), a crew from the [17th IEG](../units/17th-ieg.md), the Iron Scorpions, finds its Shadowrift exit deliberately blocked by strange boulders, later identified as [Darkstone](darkstone.md).
+Stranded in [Plot H71744AB-2](../locations/plot-h71744ab-2.md) after a misdialed humanitarian run, the crew heads for the Shadowrift to go home and finds the exit blocked by strange boulders. They are later identified as [Darkstone](darkstone.md).
 
-1. [K-Tool](../characters/k-tool.md), the rookie dozer, tries first and fails. The veterans don't laugh; they admire the effort.
+## What happened
+
+1. [K-Tool](../characters/k-tool.md), the rookie dozer, tries first and fails. The veterans don't laugh. They admire the effort.
 2. [Aurek](../characters/aurek.md) tries next.
 3. [Hangman](../characters/hangman.md) steps in with heavy lifting.
-4. The crew falls back to the Castle.
+4. The crew falls back to [the Castle](../locations/the-castle.md).
 
-It's the moment the crew realizes something is working against them on purpose, though they don't yet know who or why. (It was the [Quantum Heretics](../units/quantum-heretics.md).)
+Nobody on the crew knows yet who placed the barricade, or why.
 
-## On the convoy
+## Convoy
 
-Aurek, K-Tool, [Björn Stormweld](../characters/bjorn-stormweld.md)'s dump truck, Hangman, [Huxley](../characters/huxley.md) as the precision digger, a Humvee escort and [Ole Red](../characters/ole-red.md).
+[Aurek](../characters/aurek.md), [K-Tool](../characters/k-tool.md), [Björn Stormweld](../characters/bjorn-stormweld.md)'s dump truck, [Hangman](../characters/hangman.md), the 1592 excavator ([Huxley](../characters/huxley.md)), [Ole Red](../characters/ole-red.md) and a Hummer escort.
 
-## What comes next
+## Where it sits in the story
 
-Operation Dark Retrieval, a fully armored return to secure the Darkstone and find out who placed the barricade.
+The incident is a flash-forward. It takes place a year after the main story begins, and it opens the story the way a cold open does, so the main timeline catches up to it later.
+
+## Connections
+
+- [Darkstone](darkstone.md)
+- [Quantum Heretics](../units/quantum-heretics.md), who placed the barricade

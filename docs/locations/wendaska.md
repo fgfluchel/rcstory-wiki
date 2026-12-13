@@ -7,21 +7,8 @@ tags:
 
 <span class="status wip">Dossier in progress</span>
 
-<div class="infobox" markdown>
+**Wendaska** is a small, forgotten town where [The SPA](the-spa.md) sits. Early tribes who sensed the Shadowrift beneath it named it **"The Dark Opening"** before anyone understood what lay below.
 
-| | |
-|---|---|
-| Part of | [Slice 10904](slice-10904.md) |
-| Known for | The SPA, the proving grounds |
+The town's "spa" is a cover for a deep, fortified access point to the Shadowrift, known to only a handful of people on Earth. [The Veilwardens](../units/the-veilwardens.md) are the secret society that first sensed it.
 
-</div>
-
-**Wendaska** is a small, forgotten town where [The SPA](the-spa.md) sits. In the story, early tribes called it "The Dark Opening" because they sensed the Shadowrift beneath it long before anyone understood what it was. (That meaning is invented for the story; it isn't a real-world translation.)
-
-Wendaska is also the proving ground inside [Slice 10904](slice-10904.md) where fresh [DNA Farm](dna-farm.md) units face their first sorting, the [Mulch-Bed Evaluation](../phenomena/mulch-bed-evaluation.md).
-
-## Connections
-
-- [The Veilwardens](../units/veilwardens.md), the first guardians of the Shadowrift beneath the town
-- [The Hive](the-hive.md), beneath Wendaska
-- The Wendaska Accords, which formed the [Eastern European Coalition](../units/eastern-european-coalition.md)
+Wendaska is also the mulch-bed and pine-bark evaluation zone within [Slice 10904](slice-10904.md), where fresh [DNA Farm](dna-farm.md) arrivals undergo their first sorting: the [Mulch-Bed Evaluation](../phenomena/mulch-bed-evaluation.md).

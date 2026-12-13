@@ -12,16 +12,18 @@ tags:
 
 | | |
 |---|---|
-| Also called | Ascension |
-| For | [Project H](project-h.md) candidates |
-| When | A later-season arc |
+| Applies to | [Project H](project-h.md) candidates |
+| When | A few seasons down the road |
+| First hydraulic | [Earthshaker](../characters/earthshaker.md) |
 
 </div>
 
-**Hydraulic Evolution** is the long-term arc in which [Project H](project-h.md) candidates evolve into hydraulic forms. When one does, the rest of the cast reacts with awe at the upgraded machine's presence.
+**Hydraulic Evolution** is the long-term arc in which [Project H](project-h.md) candidates "evolve" into true hydraulic forms. The rest of the cast reacts in awe of the upgraded machine's presence, in the spirit of a legendary soldier walking into the room.
 
-It's a separate, later arc from the [TitanForge](../locations/titanforge.md) accessory upgrades. Evolution comes a few seasons down the road, not right after a rookie passes evaluation.
+It is **not** the same as the accessory upgrade [Rift Qualified](rift-qualified.md) vehicles receive at [TitanForge](../locations/titanforge.md). Hydraulic evolution is a separate, much later arc.
 
-## In the real world
+## So far
 
-Every character vehicle can be bought in real life. As each candidate's real hydraulic version is bought, that character evolves in the story. So far only one hydraulic vehicle exists: [Earthshaker](../characters/earthshaker.md), [K-Tool](../characters/k-tool.md)'s evolved form.
+[Earthshaker](../characters/earthshaker.md) is the first hydraulic machine, and the evolved form of [K-Tool](../characters/k-tool.md).
+
+Related: [The Mulch-Bed Evaluation](mulch-bed-evaluation.md), [The Rift](rift-zones.md).
