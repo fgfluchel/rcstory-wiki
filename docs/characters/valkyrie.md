@@ -34,4 +34,4 @@ A C184 MD500 micro heli kit: a 239 mm body and a 256 mm rotor. Measured against 
 ## Get the rig
 
 <!-- AFFILIATE: add the Amazon link here as https://www.amazon.com/dp/ASIN?tag=frederickgeor-20 -->
-Rigs from the series ship through [RC Story Direct](https://www.ebay.com/str/rcstorydirect). See also our [curated recommendations](https://a.co/d/01nlJDto).
+Shop the rigs from the series at our [Amazon storefront](https://www.amazon.com/shop/frederickfluchel).

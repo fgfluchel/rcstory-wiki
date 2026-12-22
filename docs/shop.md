@@ -2,8 +2,7 @@
 
 The rigs you see in the series are real RC vehicles.
 
-- **[RC Story Direct on eBay](https://www.ebay.com/str/rcstorydirect)** — rigs from the series, sourced and shipped by the RC Story team
-- **[Curated recommendations on Amazon](https://a.co/d/01nlJDto)** — gear we use and recommend
+- **[Shop the rigs on Amazon](https://www.amazon.com/shop/frederickfluchel)** — rigs from the series and gear we use and recommend, in our Amazon storefront
 
 Each character page has a **Get the rig** section with a direct link where one is available.
 

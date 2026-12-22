@@ -59,7 +59,7 @@ extra:
     - {icon: fontawesome/brands/instagram, link: "https://www.instagram.com/rcstoryofficial/"}
     - {icon: fontawesome/brands/tiktok, link: "https://www.tiktok.com/@housefluchelmechbay"}
     - {icon: fontawesome/brands/facebook, link: "https://www.facebook.com/916366408234846"}
-    - {icon: fontawesome/solid/store, link: "https://www.ebay.com/str/rcstorydirect", name: RC Story Direct on eBay}
+    - {icon: fontawesome/solid/store, link: "https://www.amazon.com/shop/frederickfluchel", name: RC Story on Amazon}
 
 nav:
   - Home: index.md

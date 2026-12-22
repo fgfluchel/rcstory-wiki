@@ -59,7 +59,7 @@ He's often described as a blue-collar paladin: lawful, steady and good. His file
 
 Aurek's colour scheme is slate yellow, charcoal grey and burnished steel, matching the 17th IEG's unit colours. Several hydraulic forms have been floated for his eventual evolution, but none is confirmed yet.
 
-Aurek's rig is also available directly from [RC Story Direct](https://www.ebay.com/str/rcstorydirect).
+Aurek's rig is also featured in our [Amazon storefront](https://www.amazon.com/shop/frederickfluchel).
 
 ## Gallery
 
@@ -69,4 +69,4 @@ Aurek's rig is also available directly from [RC Story Direct](https://www.ebay.c
 ## Get the rig
 
 <!-- AFFILIATE: add the Amazon link here as https://www.amazon.com/dp/ASIN?tag=frederickgeor-20 -->
-Rigs from the series ship through [RC Story Direct](https://www.ebay.com/str/rcstorydirect). See also our [curated recommendations](https://a.co/d/01nlJDto).
+Shop the rigs from the series at our [Amazon storefront](https://www.amazon.com/shop/frederickfluchel).

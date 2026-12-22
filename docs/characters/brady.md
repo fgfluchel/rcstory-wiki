@@ -56,4 +56,4 @@ The rig is an HB Toys APEX4 (Racing Rally RC) HB-R1602: a 1/16-scale 6th Gen For
 ## Get the rig
 
 <!-- AFFILIATE: add the Amazon link here as https://www.amazon.com/dp/ASIN?tag=frederickgeor-20 -->
-Rigs from the series ship through [RC Story Direct](https://www.ebay.com/str/rcstorydirect). See also our [curated recommendations](https://a.co/d/01nlJDto).
+Shop the rigs from the series at our [Amazon storefront](https://www.amazon.com/shop/frederickfluchel).

@@ -55,4 +55,4 @@ Huxley's planned hydraulic upgrade is an MT Model 1/14 **EC380** excavator, with
 ## Get the rig
 
 <!-- AFFILIATE: add the Amazon link here as https://www.amazon.com/dp/ASIN?tag=frederickgeor-20 -->
-Rigs from the series ship through [RC Story Direct](https://www.ebay.com/str/rcstorydirect). See also our [curated recommendations](https://a.co/d/01nlJDto).
+Shop the rigs from the series at our [Amazon storefront](https://www.amazon.com/shop/frederickfluchel).
